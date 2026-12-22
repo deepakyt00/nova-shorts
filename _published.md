@@ -64,3 +64,4 @@ One line per video: date · topic · style · title · YouTube link. Never repea
 - never sleeping / sleep deprivation (Deep Dive 3D)
 - jumping into a black hole (Nova 3D)
 - forgetting why you walked into a room / the doorway effect (Nova 3D; video file from the 2026-12-16 evening run is in videos/ but that run never logged a YouTube link)
+- does turkey really make you sleepy / tryptophan myth (Nova 3D; video file from the 2026-12-22 run is in videos/ but the YouTube upload failed with Zapier error 429 Too Many Requests on every attempt, so it was never published)
