@@ -66,3 +66,4 @@ One line per video: date · topic · style · title · YouTube link. Never repea
 - jumping into a black hole (Nova 3D)
 - forgetting why you walked into a room / the doorway effect (Nova 3D; video file from the 2026-12-16 evening run is in videos/ but that run never logged a YouTube link)
 - does turkey really make you sleepy / tryptophan myth (Nova 3D; video file from the 2026-12-22 run is in videos/ but the YouTube upload failed with Zapier error 429 Too Many Requests on every attempt, so it was never published)
+- are Santa's reindeer all female / antlers on Christmas Eve, males drop theirs by mid-December, females keep them until calving in spring, neutered males (steers) keep theirs and pull sleds (Nova 3D; video file from the 2026-12-23 run is in videos/ but the YouTube upload failed with Zapier error 429 Too Many Requests on all three attempts, so it was never published)
